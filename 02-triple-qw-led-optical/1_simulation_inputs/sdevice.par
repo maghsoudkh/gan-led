@@ -1,0 +1,50 @@
+#define ParFileDir .
+
+* HW05: the SRH lifetime of every material is set by the Workbench variable tau [s].
+* Each Scharfetter block below comes after the #includeext, so it replaces the 1 ns of the material file.
+
+Material="AlGaN" {
+  #includeext "ParFileDir/AlGaN.par"
+
+  Scharfetter {
+    taumin = 0 , 0
+    taumax = @tau@ , @tau@
+  }
+
+  LatticeParameters {
+    X = (1, 0, 0)
+    Y = (0, 0, -1)
+  }
+}
+
+Material="InGaN" {
+  #includeext "ParFileDir/InGaN.par"
+
+  Scharfetter {
+    taumin = 0 , 0
+    taumax = @tau@ , @tau@
+  }
+
+  LatticeParameters {
+    X = (1, 0, 0)
+    Y = (0, 0, -1)
+  }
+}
+
+Material="GaN" {
+  #includeext "ParFileDir/GaN.par"
+
+  Scharfetter {
+    taumin = 0 , 0
+    taumax = @tau@ , @tau@
+  }
+
+  BarrierTunneling {
+    mt = 0.1 , 0.1
+  }
+
+  LatticeParameters {
+    X = (1, 0, 0)
+    Y = (0, 0, -1)
+  }
+}

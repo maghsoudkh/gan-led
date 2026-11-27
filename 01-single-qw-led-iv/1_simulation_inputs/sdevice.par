@@ -1,0 +1,33 @@
+
+#define ParFileDir .
+
+Material="AlGaN" {
+  #includeext "ParFileDir/AlGaN.par"
+  
+  LatticeParameters {
+    X = (1, 0, 0)
+    Y = (0, 0, -1)
+  }
+}
+
+Material="InGaN" {
+  #includeext "ParFileDir/InGaN.par"
+  
+  LatticeParameters {
+    X = (1, 0, 0)
+    Y = (0, 0, -1)
+  }
+}
+
+Material="GaN" {
+  #includeext "ParFileDir/GaN.par"
+  
+  BarrierTunneling {
+    mt = 0.1 , 0.1
+  }
+ 
+  LatticeParameters {
+    X = (1, 0, 0)
+    Y = (0, 0, -1)
+  }
+}

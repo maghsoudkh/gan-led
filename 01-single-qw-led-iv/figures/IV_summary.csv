@@ -1,0 +1,17 @@
+group,run,file,V max,V @ 1 µA (V),V @ 0.1 mA (V),I @ 3.2 V (mA)
+pGaN,NA = 2e19 cm-3 (ref),IV_ref.csv,3.2,2.633,3.03,0.375
+pGaN,NA = 4e19 cm-3,IV_pGaN_4e19.csv,3.2,2.523,2.683,14.422
+pGaN,NA = 6e19 cm-3,IV_pGaN_6e19.csv,3.2,2.523,2.652,24.77
+Wk,Φm = 4.8 eV,IV_Wk_4.8.csv,3.2,2.842,,0.02
+Wk,Φm = 5.15 eV (ref),IV_ref.csv,3.2,2.633,3.03,0.375
+Wk,Φm = 5.3 eV,IV_Wk_5.3.csv,3.2,2.574,2.906,1.214
+In,In = 5 %,IV_In_05.csv,3.2,2.562,3.085,0.219
+In,In = 10 % (ref),IV_ref.csv,3.2,2.633,3.03,0.375
+In,In = 15 %,IV_In_15.csv,3.2,2.46,2.933,0.532
+In,In = 20 %,IV_In_20.csv,3.2,2.48,3.009,0.339
+PE,PE = 0,IV_PE_0.csv,3.2,2.633,3.025,0.398
+PE,PE = 0.3 (ref),IV_ref.csv,3.2,2.633,3.03,0.375
+PE,PE = 0.6,IV_PE_0.6.csv,3.2,2.968,,0.015
+EBL,NA(EBL) = 3e18 cm-3,IV_EBL_3e18.csv,3.2,2.811,,0.062
+EBL,NA(EBL) = 1e19 cm-3 (ref),IV_ref.csv,3.2,2.633,3.03,0.375
+EBL,NA(EBL) = 3e19 cm-3,IV_EBL_3e19.csv,3.2,2.644,3.051,0.319
