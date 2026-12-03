@@ -1,4 +1,4 @@
-# Single-quantum-well GaN LED: I-V study
+# Single-well LED
 
 A Sentaurus TCAD model of an InGaN/GaN LED with one quantum well and a p-type AlGaN electron blocking layer (EBL). The bias goes from 0 to 3.2 V. Each run changes one parameter of the reference device, and the study compares the current at 3.2 V.
 

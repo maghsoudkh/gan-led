@@ -1,4 +1,4 @@
-# Triple-quantum-well GaN LED: light output and efficiency
+# Triple-well LED
 
 A Sentaurus TCAD model of an LED with three In<sub>0.15</sub>Ga<sub>0.85</sub>N quantum wells and an Al<sub>0.30</sub>Ga<sub>0.70</sub>N electron blocking layer (EBL). The drive current goes from 0.01 mA to 30 mA. The study computes the optical power and the internal quantum efficiency (IQE) for three Shockley-Read-Hall (SRH) lifetimes, then tests the effect of the EBL Al fraction and the n-GaN doping.
 
